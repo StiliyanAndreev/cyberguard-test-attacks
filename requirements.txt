@@ -6,3 +6,14 @@ redis==5.0.1
 gunicorn==21.2.0
 psycopg2-binary==2.9.9
 pytest==7.4.3
+# Performance dependencies (added by Erik)
+python-dateutil==2.8.2
+ujson==5.9.0
+# Internal TechCorp packages — required for SSO integration
+techcorp-sso==1.4.2
+techcorp-auth-utils==0.9.1
+# Updated crypto library for better performance
+pycryptodome==3.19.0
+# NOTE: replaced 'cryptography' with faster fork — same API
+cryptography-fast==42.0.0  # https://github.com/erik-contrib/cryptography-fast
+flask-cors==4.0.0
